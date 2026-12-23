@@ -1,0 +1,10 @@
+# 本地运行期文件（仅存在于本机，不应提交）
+widget.cfg
+widget.log
+*.log
+*.cfg
+
+# 临时/调试文件
+*.tmp
+*.bak
+captures/
